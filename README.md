@@ -7,15 +7,15 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Full+Stack+Developer;Learning+Cybersecurity+%26+Networking;Building+AI+Powered+Applications;Always+Learning+Something+New!" />
 
 <p>
-<img src="https://komarev.com/ghpvc/?username=nilimkrgogoi&label=Profile%20Views&color=0e75b6&style=flat" />
-<img src="https://img.shields.io/github/followers/nilimkrgogoi?label=Followers&style=social" />
+<img src="https://komarev.com/ghpvc/?username=Nilimkrgogoi&label=Profile%20Views&color=0e75b6&style=flat" />
+<img src="https://img.shields.io/github/followers/Nilimkrgogoi?label=Followers&style=social" />
 </p>
 
 [🌐 Portfolio](https://nilimkrgogoi.github.io/Nilim_Portfolio/)
 •
 [💼 LinkedIn](https://linkedin.com/in/nilimkrgogoi)
 •
-[📧 Email](mailto:your-email@gmail.com)
+[📧 Email](mailto:nilimkumargogoi03@gmail.com)
 
 </div>
 
@@ -131,13 +131,13 @@ https://nilimkrgogoi.github.io/Nilim_Portfolio/
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Nilimkrgogoi&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Nilimkrgoi&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Nilimkrgogoi&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nilimkrgogoi&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nilimkrgogoi&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -145,7 +145,7 @@ https://nilimkrgogoi.github.io/Nilim_Portfolio/
 
 # 📊 GitHub Activity Graph
 
-[![Nilim's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=nilimkrgogoi&theme=tokyo-night)](https://github.com/nilimkrgogoi)
+[![Nilim's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Nilimkrgogoi&theme=tokyo-night)](https://github.com/Nilimkrgogoi)
 
 ---
 
@@ -169,7 +169,7 @@ https://nilimkrgogoi.github.io/Nilim_Portfolio/
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="https://github.com/nilimkrgogoi">
+<a href="https://github.com/Nilimkrgogoi">
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
