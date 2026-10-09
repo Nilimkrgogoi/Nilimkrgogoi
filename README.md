@@ -37,11 +37,6 @@
 
 # 🚀 Currently Learning
 
-- Advanced JavaScript
-- React.js
-- Node.js
-- Express.js
-- MongoDB
 - Linux Administration
 - Computer Networking
 - Cybersecurity Fundamentals
@@ -67,13 +62,13 @@
 ## Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,php" />
+<img src="https://skillicons.dev/icons?i=fastapi,php" />
 </p>
 
 ## Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" />
+<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
 </p>
 
 ## Tools & Technologies
