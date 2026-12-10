@@ -138,12 +138,6 @@ https://nilimkrgogoi.github.io/Nilim_Portfolio/
 
 ---
 
-# 📊 GitHub Activity Graph
-
-[![Nilim's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Nilimkrgogoi&theme=tokyo-night)](https://github.com/Nilimkrgogoi)
-
----
-
 # 🎯 2026 Goals
 
 - Build impactful Full-Stack Projects
@@ -168,7 +162,7 @@ https://nilimkrgogoi.github.io/Nilim_Portfolio/
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
-<a href="https://nilimkrgogoi.github.io/Nilim_Portfolio/">
+<a href="https://nilimkrgogoi.github.io/Nilim/">
 <img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
