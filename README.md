@@ -108,7 +108,7 @@ Responsive personal portfolio website showcasing projects, skills and achievemen
 
 🔗 Live
 
-https://nilimkrgogoi.github.io/Nilim_Portfolio/
+https://nilimkrgogoi.github.io/Nilim/
 
 ---
 
