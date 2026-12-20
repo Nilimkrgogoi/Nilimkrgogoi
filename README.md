@@ -78,7 +78,7 @@ I focus on developing full-stack web applications, REST APIs, relational databas
 
 ## Featured Projects
 
-### Digital Seva Assam — Citizen Services Portal
+### Digital Sewa Assam — Citizen Services Portal
 
 A full-stack citizen services platform featuring online applications, document submission, application tracking, role-based access control and an administrative dashboard.
 
@@ -165,7 +165,6 @@ A responsive portfolio showcasing my software projects, technical skills, educat
 - API Development and Integration
 - Database Systems
 - Cloud Computing
-- Cybersecurity and Networking
 
 ---
 
