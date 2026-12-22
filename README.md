@@ -44,7 +44,7 @@ I focus on developing full-stack web applications, REST APIs, relational databas
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,javascript,php,c,cpp,java"/>
+<img src="https://skillicons.dev/icons?i=python,javascript,php"/>
 
 ### Frontend Development
 
@@ -64,7 +64,7 @@ I focus on developing full-stack web applications, REST APIs, relational databas
 
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,vscode,postman"/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,vscode"/>
 
 ### Computer Science Fundamentals
 
